@@ -10,7 +10,7 @@ The handoff names the paths. Read them before grilling anything:
 - **The ledger** at `docs/agents/architecture-review-ledger.md` in the project under review. It records what the user turned down and why, so it settles questions rather than reopening them. Its format is in [LEDGER-FORMAT.md](./LEDGER-FORMAT.md).
 - **The domain docs**, per `docs/agents/domain.md`. The glossary names the concepts; the ADRs record decisions this session doesn't re-litigate.
 
-Run the `/codebase-design` skill for the architecture vocabulary (**module**, **interface**, **depth**, **seam**, **adapter**, **leverage**, **locality**). Use those terms exactly, and the glossary's terms for the domain. Don't drift into "component", "service", "API" or "boundary".
+Call the Skill tool with "codebase-design" for the architecture vocabulary (**module**, **interface**, **depth**, **seam**, **adapter**, **leverage**, **locality**). Use those terms exactly, and the glossary's terms for the domain. Don't drift into "component", "service", "API" or "boundary".
 
 If the report is missing from the temp directory, say so rather than reconstructing it from memory. The candidates were argued from evidence that isn't in this session, and a re-run of `/architecture-review` is the honest way back.
 
@@ -18,7 +18,7 @@ If the report is missing from the temp directory, say so rather than reconstruct
 
 Grill the candidates one at a time, top recommendation first, finishing one before starting the next. A candidate is finished when its grill reaches the routing fork and the user picks a route, not when the argument feels settled.
 
-Run the `/grill` skill for each one. The decision tree to walk:
+Call the Skill tool with "grill" for each one. The decision tree to walk:
 
 - The constraints the deepening has to hold.
 - Its dependencies and their categories, per `/codebase-design`'s DEEPENING.md.
@@ -29,7 +29,7 @@ Grilling ends with its usual routing fork: build it now, capture with `/to-spec`
 
 ## Side effects
 
-Decisions crystallise mid-grill. Run the `/domain-modelling` skill to keep the domain model current as they do, rather than saving them for the end:
+Decisions crystallise mid-grill. Call the Skill tool with "domain-modelling" to keep the domain model current as they do, rather than saving them for the end:
 
 - **Naming a deepened module after a concept the glossary lacks?** Add the term.
 - **Sharpening a fuzzy term during the conversation?** Update the glossary right there.

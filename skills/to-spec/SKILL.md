@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user, just synthesise what you already know. Synthesise only what was discussed or follows directly from it; if a section of the template has no material, write "Not discussed" rather than inventing content.
 
-The task tracker conventions live in `docs/agents/task-tracker.md`. Run `/setup-skills` if that file doesn't exist.
+The task tracker conventions live in `docs/agents/task-tracker.md`. If that file doesn't exist, tell the user to run `/setup-skills`.
 
 When `/scout` charted a map for this work, that map is the second input: read its **Decisions so far** and follow the links into the decision tasks holding the detail, per the tracker's Scouting operations. The map carries ground no conversation holds, so a fresh session that starts empty still has everything it needs. Publish the spec into the same feature the map belongs to, so the route and its outcome sit together.
 
@@ -16,11 +16,11 @@ When `/scout` charted a map for this work, that map is the second input: read it
 
 1. Explore the project to understand the current state of the codebase, if you haven't already. Use the project's domain glossary vocabulary throughout the spec and respect any ADRs in the area you're touching (see `docs/agents/domain.md`).
 
-2. Sketch out the seams at which you're going to test the feature. Run the `/codebase-design` skill for the seam vocabulary and the rules for choosing one.
+2. Sketch out the seams at which you're going to test the feature. Call the Skill tool with "codebase-design" for the seam vocabulary and the rules for choosing one.
 
    Check with the user that these seams match their expectations. This is the only question this skill asks.
 
-   Whether the project uses tests comes from the `### Testing` stance in the Agent skills block (if the stance is missing, re-run `/setup-skills`). When the project doesn't use tests, skip this step; the spec's Verification section covers checking the change instead.
+   Whether the project uses tests comes from the `### Testing` stance in the Agent skills block (if the stance is missing, tell the user to re-run `/setup-skills`). When the project doesn't use tests, skip this step; the spec's Verification section covers checking the change instead.
 
 3. Give the spec a short feature title, write it using the template below, then publish it to the task tracker in its initial `draft` state as the tracker conventions record it (the local tracker uses the status frontmatter shown below, `status: draft` and `updated` today; GitHub uses an open issue with no status label). The tracker conventions derive the task title or feature slug from the title. The tracker conventions are the only publish target: spec-like files found elsewhere in the project (leftovers from other tooling, old plans or design docs) don't override them.
 

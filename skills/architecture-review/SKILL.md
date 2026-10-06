@@ -12,7 +12,7 @@ The run ends at triage. Grilling the candidates the user accepted is a separate 
 
 This command is informed by the project's domain model and built on a shared design vocabulary:
 
-- Run the `/codebase-design` skill for the architecture vocabulary (**module**, **interface**, **depth**, **seam**, **adapter**, **leverage**, **locality**) and its principles (the deletion test, "the interface is the verification surface", "one adapter = hypothetical seam, two = real"). Use these terms exactly in every suggestion; don't drift into "component", "service", "API" or "boundary".
+- Call the Skill tool with "codebase-design" for the architecture vocabulary (**module**, **interface**, **depth**, **seam**, **adapter**, **leverage**, **locality**) and its principles (the deletion test, "the interface is the verification surface", "one adapter = hypothetical seam, two = real"). Use these terms exactly in every suggestion; don't drift into "component", "service", "API" or "boundary".
 - The domain doc conventions live in `docs/agents/domain.md`: the glossary gives names to good seams, and ADRs record decisions this command doesn't re-litigate.
 - The review ledger at `docs/agents/architecture-review-ledger.md` records what past runs proposed and the user turned down. Reading it first is what stops this command re-suggesting the same deepenings run after run; see [LEDGER-FORMAT.md](./LEDGER-FORMAT.md).
 
@@ -75,7 +75,7 @@ Then write the ledger before acting on any of it, per [LEDGER-FORMAT.md](./LEDGE
 
 **Maybe-later**: offer to capture each as a task per the tracker conventions in `docs/agents/task-tracker.md`, and link the task from its ledger entry. Don't publish them unasked, a parked candidate is the user's call rather than backlog filler.
 
-**No**: discard. When the reason is load-bearing rather than ephemeral, offer an ADR per `/domain-modelling`'s criteria and link it from the ledger entry.
+**No**: discard. When the reason is load-bearing rather than ephemeral, call the Skill tool with "domain-modelling" for its ADR criteria, offer an ADR and link it from the ledger entry.
 
 Both are cheap and they finish the run, so do them now rather than carrying them into a session that may not reach them. That leaves only the yes-queue outstanding.
 

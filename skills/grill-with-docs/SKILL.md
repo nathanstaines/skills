@@ -4,4 +4,4 @@ description: A relentless interview to sharpen a plan or design, capturing domai
 disable-model-invocation: true
 ---
 
-Run a `/grill` session with the `/domain-modelling` skill active, capturing terms and decisions as they resolve.
+Call the Skill tool twice, for "grill" and "domain-modelling". Run the grill with domain modelling active, capturing terms and decisions as they resolve.

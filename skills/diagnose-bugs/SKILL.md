@@ -15,7 +15,7 @@ When exploring the codebase, build a clear mental model of the relevant modules 
 
 Spend disproportionate effort here. **Be aggressive. Be creative. Refuse to give up.**
 
-Which loop to reach for first follows the project's `### Testing` stance in the Agent skills block (if the stance is missing, re-run `/setup-skills`). Where the project tests, a failing test at the right seam (`/codebase-design` owns the seam vocabulary) is the natural first loop. Where it's test-free, skip past the test and go straight to a script, harness or replay loop. The stance decides; the order below is only a default.
+Which loop to reach for first follows the project's `### Testing` stance in the Agent skills block (if the stance is missing, tell the user to re-run `/setup-skills`). Where the project tests, a failing test at the right seam (call the Skill tool with "codebase-design" for the seam vocabulary) is the natural first loop. Where it's test-free, skip past the test and go straight to a script, harness or replay loop. The stance decides; the order below is only a default.
 
 ### Ways to construct one, in roughly this order
 

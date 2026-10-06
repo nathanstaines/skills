@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Answer one question in one screen: **where is this project, and what should I pick up next?**
 
-The task tracker conventions live in `docs/agents/task-tracker.md`. Run `/setup-skills` if that file doesn't exist.
+The task tracker conventions live in `docs/agents/task-tracker.md`. If that file doesn't exist, tell the user to run `/setup-skills`.
 
 This skill only reads. It never changes a status, never publishes and never closes anything; acting on what it surfaces is `/implement`'s job, or the user's.
 

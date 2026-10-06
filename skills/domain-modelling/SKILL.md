@@ -1,6 +1,6 @@
 ---
 name: domain-modelling
-description: Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, when an architectural decision needs recording or when another skill needs to maintain the domain model.
+description: Build and sharpen a project's domain model. Use when discussing codebase terminology, when writing or editing GLOSSARY.md or when recording or editing an ADR.
 ---
 
 # Domain modelling

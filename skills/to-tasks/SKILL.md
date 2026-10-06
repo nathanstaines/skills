@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Break a plan, spec or conversation into a set of **tasks**: tracer-bullet vertical slices, each declaring the tasks that **block** it.
 
-The task tracker conventions live in `docs/agents/task-tracker.md`. Run `/setup-skills` if that file doesn't exist.
+The task tracker conventions live in `docs/agents/task-tracker.md`. If that file doesn't exist, tell the user to run `/setup-skills`.
 
 ## Process
 

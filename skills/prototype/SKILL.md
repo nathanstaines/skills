@@ -14,7 +14,7 @@ Read the surrounding code and any supplied task. State what the prototype must p
 
 When working through `/scout`, use its selected decision task. Scout owns eligibility checks, claiming, resolution and map updates; this skill supplies the prototype and verdict. If invoked directly with a scout task, have the user run `/scout` with that task first rather than bypassing its lifecycle.
 
-Standalone use needs no tracker setup. If the user supplies another tracker reference, read `docs/agents/task-tracker.md`; run `/setup-skills` if those conventions are missing.
+Standalone use needs no tracker setup. If the user supplies another tracker reference, read `docs/agents/task-tracker.md`; if those conventions are missing, tell the user to run `/setup-skills`.
 
 ## 2. Pick the shape
 

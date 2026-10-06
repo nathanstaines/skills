@@ -7,7 +7,7 @@ description: Test-driven development, the red → green loop. Use when the user 
 
 TDD is the red → green loop. This skill is the reference that makes that loop produce tests worth keeping: what a good test is, where tests go, the anti-patterns and the rules of the loop. Every section applies on every cycle; consult them before and during the loop, not after.
 
-Where tests live and which runner to use comes from the `### Testing` stance in the Agent skills block (if the stance is missing, re-run `/setup-skills`). When the recorded stance is test-free, surface the contradiction before writing any tests; if the user wants to proceed, update the stance to match. When the stance says tests are welcome but none exist yet, the loop's first tests set the pattern; once they land, update the stance line to record where they live and which runner.
+Where tests live and which runner to use comes from the `### Testing` stance in the Agent skills block (if the stance is missing, tell the user to re-run `/setup-skills`). When the recorded stance is test-free, surface the contradiction before writing any tests; if the user wants to proceed, update the stance to match. When the stance says tests are welcome but none exist yet, the loop's first tests set the pattern; once they land, update the stance line to record where they live and which runner.
 
 When exploring the codebase, use the project's domain glossary vocabulary in test names and interface language and respect any ADRs in the area you're touching (see `docs/agents/domain.md`).
 
@@ -19,7 +19,7 @@ See [tests.md](tests.md) for examples and [mocking.md](mocking.md) for mocking g
 
 ## Seams: where tests go
 
-A **seam** is where a module's interface lives: the place you test at, observing behaviour without reaching inside. Tests live at seams, never against internals. Run the `/codebase-design` skill for the seam vocabulary and the rules for choosing one.
+A **seam** is where a module's interface lives: the place you test at, observing behaviour without reaching inside. Tests live at seams, never against internals. Call the Skill tool with "codebase-design" for the seam vocabulary and the rules for choosing one.
 
 **Test only at pre-agreed seams.** Before writing any test, write down the seams under test and confirm them with the user. When a spec from `/to-spec` already records the agreed seams, those count as confirmed; don't re-ask. No test is written at an unconfirmed seam. You can't test everything; agreeing the seams up front is how testing effort lands on the critical paths and complex logic instead of every edge case.
 
