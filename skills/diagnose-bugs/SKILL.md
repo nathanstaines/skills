@@ -13,7 +13,7 @@ When exploring the codebase, build a clear mental model of the relevant modules 
 
 **This is the skill.** Everything else is mechanical. If you have a **tight** pass/fail signal for the bug, one that goes red on _this_ bug, you will find the cause; bisection, hypothesis-testing and instrumentation all just consume it. If you don't have one, no amount of staring at code will save you.
 
-Spend disproportionate effort here. **Be aggressive. Be creative. Refuse to give up.**
+Spend disproportionate effort here.
 
 Which loop to reach for first follows the project's `### Testing` stance in the Agent skills block (if the stance is missing, tell the user to re-run `/setup-skills`). Where the project tests, a failing test at the right seam (call the Skill tool with "codebase-design" for the seam vocabulary) is the natural first loop. Where it's test-free, skip past the test and go straight to a script, harness or replay loop. The stance decides; the order below is only a default.
 
